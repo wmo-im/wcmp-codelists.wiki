@@ -13,7 +13,7 @@ This document describes workflow on releasing WCMP codelists
   - update `gmx:versionNumber/gco:CharacterString` to new version `x.y.z`
   - update `gmx:versionDate/gco:Date` to current date (`YYYY-MM-DD`)
   - commit changes accordingly (`git commit -m 'update release version x.y.z' && git push origin new-release-x.y.z`)
-  - open a GitHub pull request for review/comment/merge
+  - open a GitHub pull request for review/comment/merge (delete the `new-release-x.y.z` branch thereafter)
   - create a release tag (`git tag -a x.y.z -m 'tagging release x.y.z' && git push --tags`)
 - the codelists are now tagged at https://github.com/wmo-im/wmcp-codelists/archive/x.y.z.zip
 - WMO uses this tag to publish the minted version of the codelists to codes.wmo.int and schemas.wmo.int
